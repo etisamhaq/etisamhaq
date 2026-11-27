@@ -16,7 +16,7 @@
 * Built and contributed to multiple end-to-end AI/ML and full-stack projects, delivering production-ready intelligent systems
 * Currently exploring **advanced LLMs, agentic workflows, and scalable AI systems**
 * 235+ lessons and 50+ students taught in Python, databases, AI and data analysis — rated 5.0 ★
-* Open-source contributor to [Omnigent](https://github.com/omnigent-ai/omnigent) and [ECC](https://github.com/affaan-m/ECC)
+* Open-source contributor to [Omnigent](https://github.com/omnigent-ai/omnigent), [ECC](https://github.com/affaan-m/ECC) and [SREGym](https://github.com/SREGym/SREGym)
 
 ---
 
