@@ -53,6 +53,9 @@ A live online store with guest and account checkout, secure authentication, prod
 **[ECC](https://github.com/affaan-m/ECC)**: agent-harness optimization system for Claude Code, Codex, Cursor and more (290k+ stars)
 - [#2364: Add Python CI (ruff, mypy, pytest)](https://github.com/affaan-m/ECC/pull/2364) (merged). The LLM-abstraction package had 89 tests that never ran in CI. Added a Python 3.11/3.12 CI job and fixed the config and lint issues it surfaced.
 
+**[SREGym](https://github.com/SREGym/SREGym)**: benchmark that tests whether AI agents can resolve production incidents (430+ stars)
+- [#1177: Give same-minute runs separate log files](https://github.com/SREGym/SREGym/pull/1177) (merged). Log files were named only by the minute and opened in append mode, so two runs started in the same minute mixed their logs into one file. Each run now claims its own file atomically (`_2`, `_3`, …), with 4 tests including 16 concurrent runs.
+
 ---
 
 ## 🛠️ Skills & Tech Stack
