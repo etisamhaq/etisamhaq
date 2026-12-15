@@ -28,7 +28,7 @@ A Chrome extension that turns watching a video into working with it: one-click s
 
 ### [Montlify](https://montlify.com/) — AI productivity platform
 A SaaS platform bringing together 33+ AI tools for writing, research and workflow automation, with AI chatbots, user accounts and subscription plans. Long-running tasks run in the background so the platform stays fast.
-<br/>🔗 [Website](https://montlify.com/) · [Demo video](https://youtu.be/vqfUoKvPpYI)
+<br/>🔗 [Website](https://montlify.com/) · [Demo video](https://www.youtube.com/watch?v=MBTz4eSRZwk)
 
 ### [Sovereign](https://sovereign-compliance.vercel.app) — AI compliance auditing platform
 A self-hosted platform that audits contracts against GDPR, HIPAA and SOC 2 and returns a severity-ranked risk report, with every finding cited back to the exact clause and regulation it came from. Runs on private inference, so documents never leave your infrastructure.
