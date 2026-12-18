@@ -158,4 +158,7 @@ A live online store with guest and account checkout, secure authentication, prod
   <a href="https://www.linkedin.com/in/etisamulhaq">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
+  <a href="mailto:etisamhaq24@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
 </p>
